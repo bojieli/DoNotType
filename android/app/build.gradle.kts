@@ -116,12 +116,12 @@ val syncContract by tasks.registering(Sync::class) {
 tasks.named("preBuild") { dependsOn(syncContract) }
 
 dependencies {
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("com.google.android.material:material:1.14.0")
     implementation("com.microsoft.onnxruntime:onnxruntime-android:1.32.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
-    implementation("org.json:json:20260814")
+    implementation("org.json:json:20261213")
     implementation("com.journeyapps:zxing-android-embedded:4.3.0")
     testImplementation("junit:junit:4.13.2")
     // Local JVM tests need the desktop native library; production still packages the Android AAR.
